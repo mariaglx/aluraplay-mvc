@@ -3,7 +3,7 @@ CREATE SCHEMA `alura_plays` ;
 CREATE TABLE videos (
 id INT PRIMARY KEY AUTO_INCREMENT,
 url VARCHAR(255) NOT NULL,
-titulo VARCHAR(255) NOT NULL
+titulo VARCHAR(255) NOT NULL,
 path_imagem varchar(255));
 
 CREATE TABLE usuarios (

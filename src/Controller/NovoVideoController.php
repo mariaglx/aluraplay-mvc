@@ -35,7 +35,7 @@ class NovoVideoController implements RequestHandlerInterface
                 $finfo = new \finfo(FILEINFO_MIME_TYPE);
                 $mimeType = $finfo->file($_FILES['imagem']['tmp_name']);
 
-                if (str_starts_with($mimeType, 'imagem/')) {
+                if (str_starts_with($mimeType, 'image/')) {
                     $nomeSeguroImagem = uniqid('upload') . '-' . pathinfo($_FILES['imagem']['name'], PATHINFO_BASENAME);
                     move_uploaded_file(
                         $_FILES['imagem']['tmp_name'],

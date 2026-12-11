@@ -37,7 +37,7 @@ class RemoverVideoController implements RequestHandlerInterface
             // LOG
             $this->logger->info("Video $id excluído", ['video' => $video->toArray()]);
             
-            return new Response(200, ['Location' => '/']);
+            return new Response(302, ['Location' => '/']);
         } catch (\Exception $e) {
             if ($this->repositorio->getPdo()->inTransaction()) {
                 $this->repositorio->getPdo()->rollback();

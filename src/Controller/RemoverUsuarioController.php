@@ -21,7 +21,7 @@ class RemoverUsuarioController implements RequestHandlerInterface
         try {
             $queryParams = $request->getQueryParams();
             $id = filter_var($queryParams['id'], FILTER_VALIDATE_INT);
-            if ($id === false && $id === null) {
+            if ($id === false || $id === null) {
                 $this->flashMessage(['text' => 'Não foi possível excluir o usuário!', 'type' => 'error']);
                 return new Response(302, ['Location' => '/usuarios']);
             }

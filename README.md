@@ -30,7 +30,7 @@ config/
   dependencies.php   container de dependências (PDO, Plates, Monolog)
 public/              front controller, CSS, JS e imagens
 src/
-  Controller/        um controller por ação (17 no total)
+  Controller/        um controller por ação (16 no total)
   Helper/            traits de mensagens flash e de renderização
   Model/
     Entidade/        Video e Usuario

@@ -2,7 +2,7 @@
 
 Aplicação web para cadastrar, listar, editar e remover vídeos, com login de usuários. Foi feita sem framework para praticar a arquitetura MVC e as PSRs que frameworks como Laravel e Symfony usam por baixo.
 
-> Projeto desenvolvido durante os cursos de PHP para web da Alura.
+> Projeto desenvolvido em julho de 2026, durante os cursos de PHP para web da Alura.
 
 ## Funcionalidades
 
